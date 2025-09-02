@@ -1,0 +1,892 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Agence créative digitale spécialisée dans le design et le développement web moderne">
+    <meta name="keywords" content="agence web, design, développement, créatif, digital">
+    <title>CreativeWave - Agence Créative Digitale</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="assets/images/favicon.ico">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="./css/style.css">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Loading Animation -->
+    <div id="loader" class="loader">
+        <div class="loader-content">
+            <div class="spinner"></div>
+            <p>Chargement...</p>
+        </div>
+    </div>
+
+    <!-- Header & Navigation -->
+    <header class="header" id="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <!-- Logo -->
+                <div class="nav-logo">
+                    <a href="#home">
+                        <span class="logo-text">Creative<span class="logo-accent">Wave</span></span>
+                    </a>
+                </div>
+
+                <!-- Navigation Menu -->
+                <ul class="nav-menu" id="nav-menu">
+                    <li class="nav-item">
+                        <a href="#home" class="nav-link active">Accueil</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#about" class="nav-link">À Propos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#services" class="nav-link">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#portfolio" class="nav-link">Portfolio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#team" class="nav-link">Équipe</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#testimonials" class="nav-link">Témoignages</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#contact" class="nav-link">Contact</a>
+                    </li>
+                </ul>
+
+                <!-- Theme Switcher -->
+                <div class="theme-switcher">
+                    <button id="theme-toggle" class="theme-btn" aria-label="Changer de thème">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                </div>
+
+                <!-- Mobile Menu Toggle -->
+                <div class="hamburger" id="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-background">
+                <img src="assets/images/hero-section-bg.png" alt="Background créatif" class="hero-bg-img">
+                <div class="hero-overlay"></div>
+            </div>
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <h1 class="hero-title">
+                            <span class="title-line">Créativité &</span>
+                            <span class="title-line">Innovation</span>
+                            <span class="title-accent">Digitale</span>
+                        </h1>
+                        <p class="hero-description">
+                            Nous transformons vos idées en expériences digitales exceptionnelles. 
+                            Notre agence créative combine design innovant et développement technique 
+                            pour créer des solutions web qui marquent les esprits.
+                        </p>
+                        <div class="hero-buttons">
+                            <a href="#contact" class="btn btn-primary">
+                                Démarrer un projet
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                            <a href="#portfolio" class="btn btn-secondary">
+                                <i class="fas fa-play"></i>
+                                Voir nos réalisations
+                            </a>
+                        </div>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="150">0</span>
+                            <span class="stat-label">Projets Réalisés</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="98">0</span>
+                            <span class="stat-label">% Satisfaction Client</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="5">0</span>
+                            <span class="stat-label">Années d'Expérience</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <div class="scroll-arrow">
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">À Propos de Nous</span>
+                    <h2 class="section-title">Votre Partenaire Créatif Digital</h2>
+                    <p class="section-description">
+                        Depuis 5 ans, nous accompagnons les entreprises dans leur transformation digitale 
+                        en créant des expériences web uniques et mémorables.
+                    </p>
+                </div>
+                <div class="about-content">
+                    <div class="about-text">
+                        <div class="about-item">
+                            <div class="about-icon">
+                                <i class="fas fa-lightbulb"></i>
+                            </div>
+                            <div class="about-info">
+                                <h3>Innovation Constante</h3>
+                                <p>Nous restons à la pointe des dernières technologies et tendances design pour offrir des solutions avant-gardistes.</p>
+                            </div>
+                        </div>
+                        <div class="about-item">
+                            <div class="about-icon">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <div class="about-info">
+                                <h3>Approche Collaborative</h3>
+                                <p>Nous travaillons en étroite collaboration avec nos clients pour comprendre leurs besoins et dépasser leurs attentes.</p>
+                            </div>
+                        </div>
+                        <div class="about-item">
+                            <div class="about-icon">
+                                <i class="fas fa-rocket"></i>
+                            </div>
+                            <div class="about-info">
+                                <h3>Performance Optimale</h3>
+                                <p>Chaque projet est optimisé pour offrir une expérience utilisateur fluide et des performances exceptionnelles.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-visual">
+                        <div class="about-image">
+                            <img src="assets/images/services-web-design.png" alt="Notre équipe créative" loading="lazy">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="services section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Nos Services</span>
+                    <h2 class="section-title">Solutions Créatives Complètes</h2>
+                    <p class="section-description">
+                        De la conception à la réalisation, nous offrons une gamme complète de services 
+                        pour donner vie à vos projets digitaux.
+                    </p>
+                </div>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-palette"></i>
+                        </div>
+                        <h3 class="service-title">Design UI/UX</h3>
+                        <p class="service-description">
+                            Création d'interfaces utilisateur intuitives et d'expériences utilisateur 
+                            engageantes qui convertissent vos visiteurs en clients.
+                        </p>
+                        <ul class="service-features">
+                            <li>Recherche utilisateur</li>
+                            <li>Wireframing & Prototypage</li>
+                            <li>Design System</li>
+                            <li>Tests d'utilisabilité</li>
+                        </ul>
+                        <div class="service-hover-effect"></div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h3 class="service-title">Développement Web</h3>
+                        <p class="service-description">
+                            Développement de sites web et applications performants avec les 
+                            dernières technologies et frameworks modernes.
+                        </p>
+                        <ul class="service-features">
+                            <li>Sites web responsives</li>
+                            <li>Applications web</li>
+                            <li>E-commerce</li>
+                            <li>CMS personnalisés</li>
+                        </ul>
+                        <div class="service-hover-effect"></div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <h3 class="service-title">Applications Mobile</h3>
+                        <p class="service-description">
+                            Développement d'applications mobiles natives et hybrides pour 
+                            iOS et Android avec une expérience utilisateur optimale.
+                        </p>
+                        <ul class="service-features">
+                            <li>Applications natives</li>
+                            <li>Applications hybrides</li>
+                            <li>Progressive Web Apps</li>
+                            <li>Optimisation performance</li>
+                        </ul>
+                        <div class="service-hover-effect"></div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h3 class="service-title">Marketing Digital</h3>
+                        <p class="service-description">
+                            Stratégies marketing digitales complètes pour augmenter votre 
+                            visibilité en ligne et générer plus de leads qualifiés.
+                        </p>
+                        <ul class="service-features">
+                            <li>SEO & SEA</li>
+                            <li>Social Media</li>
+                            <li>Content Marketing</li>
+                            <li>Analytics & Reporting</li>
+                        </ul>
+                        <div class="service-hover-effect"></div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3 class="service-title">Maintenance & Support</h3>
+                        <p class="service-description">
+                            Services de maintenance continue et support technique pour 
+                            assurer la sécurité et les performances de vos projets.
+                        </p>
+                        <ul class="service-features">
+                            <li>Maintenance préventive</li>
+                            <li>Mises à jour sécurité</li>
+                            <li>Support technique 24/7</li>
+                            <li>Monitoring performance</li>
+                        </ul>
+                        <div class="service-hover-effect"></div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <h3 class="service-title">Formation & Conseil</h3>
+                        <p class="service-description">
+                            Formation de vos équipes et conseil stratégique pour optimiser 
+                            votre présence digitale et vos processus internes.
+                        </p>
+                        <ul class="service-features">
+                            <li>Formation équipes</li>
+                            <li>Audit digital</li>
+                            <li>Conseil stratégique</li>
+                            <li>Accompagnement projet</li>
+                        </ul>
+                        <div class="service-hover-effect"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Section -->
+        <section id="portfolio" class="portfolio section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Notre Portfolio</span>
+                    <h2 class="section-title">Projets Récents</h2>
+                    <p class="section-description">
+                        Découvrez quelques-unes de nos réalisations récentes qui illustrent 
+                        notre expertise et notre créativité.
+                    </p>
+                </div>
+                
+                <!-- Portfolio Filters -->
+                <div class="portfolio-filters">
+                    <button class="filter-btn active" data-filter="all">Tous</button>
+                    <button class="filter-btn" data-filter="web">Sites Web</button>
+                    <button class="filter-btn" data-filter="mobile">Mobile</button>
+                    <button class="filter-btn" data-filter="branding">Branding</button>
+                    <button class="filter-btn" data-filter="ecommerce">E-commerce</button>
+                </div>
+
+                <!-- Portfolio Grid -->
+                <div class="portfolio-grid">
+                    <div class="portfolio-item" data-category="web">
+                        <div class="portfolio-image">
+                            <img src="assets/images/portfolio-web-dev.png" alt="Projet E-commerce Fashion" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-content">
+                                    <h3 class="portfolio-title">E-commerce Fashion</h3>
+                                    <p class="portfolio-category">Site Web • E-commerce</p>
+                                    <div class="portfolio-buttons">
+                                        <button class="portfolio-btn" onclick="openPortfolioModal('project1')">
+                                            <i class="fas fa-eye"></i>
+                                        </button>
+                                        <a href="#" class="portfolio-btn" target="_blank">
+                                            <i class="fas fa-external-link-alt"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-category="mobile">
+                        <div class="portfolio-image">
+                            <img src="assets/images/portfolio-web-dev.png" alt="Application Fitness" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-content">
+                                    <h3 class="portfolio-title">Application Fitness</h3>
+                                    <p class="portfolio-category">Mobile • Santé</p>
+                                    <div class="portfolio-buttons">
+                                        <button class="portfolio-btn" onclick="openPortfolioModal('project2')">
+                                            <i class="fas fa-eye"></i>
+                                        </button>
+                                        <a href="#" class="portfolio-btn" target="_blank">
+                                            <i class="fas fa-external-link-alt"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-category="web branding">
+                        <div class="portfolio-image">
+                            <img src="assets/images/services-web-design.png" alt="Site Corporate" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-content">
+                                    <h3 class="portfolio-title">Site Corporate</h3>
+                                    <p class="portfolio-category">Site Web • Branding</p>
+                                    <div class="portfolio-buttons">
+                                        <button class="portfolio-btn" onclick="openPortfolioModal('project3')">
+                                            <i class="fas fa-eye"></i>
+                                        </button>
+                                        <a href="#" class="portfolio-btn" target="_blank">
+                                            <i class="fas fa-external-link-alt"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-category="ecommerce">
+                        <div class="portfolio-image">
+                            <img src="assets/images/hero-section-bg.png" alt="Marketplace B2B" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-content">
+                                    <h3 class="portfolio-title">Marketplace B2B</h3>
+                                    <p class="portfolio-category">E-commerce • B2B</p>
+                                    <div class="portfolio-buttons">
+                                        <button class="portfolio-btn" onclick="openPortfolioModal('project4')">
+                                            <i class="fas fa-eye"></i>
+                                        </button>
+                                        <a href="#" class="portfolio-btn" target="_blank">
+                                            <i class="fas fa-external-link-alt"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-category="mobile">
+                        <div class="portfolio-image">
+                            <img src="assets/images/portfolio-web-dev.png" alt="App Restaurant" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-content">
+                                    <h3 class="portfolio-title">App Restaurant</h3>
+                                    <p class="portfolio-category">Mobile • Food</p>
+                                    <div class="portfolio-buttons">
+                                        <button class="portfolio-btn" onclick="openPortfolioModal('project5')">
+                                            <i class="fas fa-eye"></i>
+                                        </button>
+                                        <a href="#" class="portfolio-btn" target="_blank">
+                                            <i class="fas fa-external-link-alt"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-item" data-category="web">
+                        <div class="portfolio-image">
+                            <img src="assets/images/services-web-design.png" alt="Portfolio Artiste" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-content">
+                                    <h3 class="portfolio-title">Portfolio Artiste</h3>
+                                    <p class="portfolio-category">Site Web • Art</p>
+                                    <div class="portfolio-buttons">
+                                        <button class="portfolio-btn" onclick="openPortfolioModal('project6')">
+                                            <i class="fas fa-eye"></i>
+                                        </button>
+                                        <a href="#" class="portfolio-btn" target="_blank">
+                                            <i class="fas fa-external-link-alt"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Team Section -->
+        <section id="team" class="team section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Notre Équipe</span>
+                    <h2 class="section-title">Les Créatifs Derrière Vos Projets</h2>
+                    <p class="section-description">
+                        Une équipe passionnée et expérimentée, dédiée à transformer vos idées 
+                        en réalités digitales exceptionnelles.
+                    </p>
+                </div>
+                <div class="team-grid">
+                    <div class="team-member">
+                        <div class="member-image">
+                            <img src="assets/images/services-web-design.png" alt="Sarah Martin" loading="lazy">
+                            <div class="member-overlay">
+                                <div class="member-social">
+                                    <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                                    <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                                    <a href="#" class="social-link"><i class="fab fa-dribbble"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="member-info">
+                            <h3 class="member-name">Sarah Martin</h3>
+                            <p class="member-role">Directrice Créative</p>
+                            <p class="member-description">
+                                Experte en design UX/UI avec plus de 8 ans d'expérience dans la création 
+                                d'expériences digitales innovantes.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="team-member">
+                        <div class="member-image">
+                            <img src="assets/images/portfolio-web-dev.png" alt="Alexandre Dubois" loading="lazy">
+                            <div class="member-overlay">
+                                <div class="member-social">
+                                    <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                                    <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                                    <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="member-info">
+                            <h3 class="member-name">Alexandre Dubois</h3>
+                            <p class="member-role">Lead Developer</p>
+                            <p class="member-description">
+                                Développeur full-stack passionné par les nouvelles technologies et 
+                                l'optimisation des performances web.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="team-member">
+                        <div class="member-image">
+                            <img src="assets/images/hero-section-bg.png" alt="Emma Rousseau" loading="lazy">
+                            <div class="member-overlay">
+                                <div class="member-social">
+                                    <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                                    <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                                    <a href="#" class="social-link"><i class="fab fa-behance"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="member-info">
+                            <h3 class="member-name">Emma Rousseau</h3>
+                            <p class="member-role">Designer Graphique</p>
+                            <p class="member-description">
+                                Créative talentueuse spécialisée dans l'identité visuelle et 
+                                le design d'interfaces modernes et élégantes.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="team-member">
+                        <div class="member-image">
+                            <img src="assets/images/services-web-design.png" alt="Thomas Leroy" loading="lazy">
+                            <div class="member-overlay">
+                                <div class="member-social">
+                                    <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                                    <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                                    <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="member-info">
+                            <h3 class="member-name">Thomas Leroy</h3>
+                            <p class="member-role">Chef de Projet</p>
+                            <p class="member-description">
+                                Gestionnaire de projet expérimenté, garant de la qualité et 
+                                du respect des délais de nos réalisations.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section id="testimonials" class="testimonials section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Témoignages</span>
+                    <h2 class="section-title">Ce Que Disent Nos Clients</h2>
+                    <p class="section-description">
+                        La satisfaction de nos clients est notre priorité. Découvrez leurs retours 
+                        sur notre collaboration et les résultats obtenus.
+                    </p>
+                </div>
+                <div class="testimonials-carousel">
+                    <div class="testimonial-track" id="testimonial-track">
+                        <div class="testimonial-slide active">
+                            <div class="testimonial-content">
+                                <div class="testimonial-text">
+                                    <i class="fas fa-quote-left quote-icon"></i>
+                                    <p>
+                                        "CreativeWave a transformé notre vision en une réalité digitale exceptionnelle. 
+                                        Leur expertise technique et leur créativité ont dépassé toutes nos attentes. 
+                                        Le site web qu'ils ont créé pour nous a augmenté notre taux de conversion de 150%."
+                                    </p>
+                                </div>
+                                <div class="testimonial-author">
+                                    <div class="author-image">
+                                        <img src="assets/images/services-web-design.png" alt="Marie Dupont" loading="lazy">
+                                    </div>
+                                    <div class="author-info">
+                                        <h4 class="author-name">Marie Dupont</h4>
+                                        <p class="author-role">CEO, TechStart</p>
+                                        <div class="testimonial-rating">
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="testimonial-slide">
+                            <div class="testimonial-content">
+                                <div class="testimonial-text">
+                                    <i class="fas fa-quote-left quote-icon"></i>
+                                    <p>
+                                        "Une équipe professionnelle et à l'écoute. Ils ont su comprendre nos besoins 
+                                        et proposer des solutions innovantes. Le processus de développement a été 
+                                        transparent et les délais respectés. Je recommande vivement leurs services."
+                                    </p>
+                                </div>
+                                <div class="testimonial-author">
+                                    <div class="author-image">
+                                        <img src="assets/images/portfolio-web-dev.png" alt="Pierre Moreau" loading="lazy">
+                                    </div>
+                                    <div class="author-info">
+                                        <h4 class="author-name">Pierre Moreau</h4>
+                                        <p class="author-role">Directeur Marketing, InnovateCorp</p>
+                                        <div class="testimonial-rating">
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="testimonial-slide">
+                            <div class="testimonial-content">
+                                <div class="testimonial-text">
+                                    <i class="fas fa-quote-left quote-icon"></i>
+                                    <p>
+                                        "Collaboration exceptionnelle avec CreativeWave. Leur approche créative et 
+                                        leur expertise technique ont permis de créer une application mobile qui a 
+                                        révolutionné notre façon de travailler. Support client remarquable."
+                                    </p>
+                                </div>
+                                <div class="testimonial-author">
+                                    <div class="author-image">
+                                        <img src="assets/images/hero-section-bg.png" alt="Sophie Bernard" loading="lazy">
+                                    </div>
+                                    <div class="author-info">
+                                        <h4 class="author-name">Sophie Bernard</h4>
+                                        <p class="author-role">Fondatrice, EcoSolutions</p>
+                                        <div class="testimonial-rating">
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Carousel Controls -->
+                    <div class="carousel-controls">
+                        <button class="carousel-btn prev-btn" id="prev-testimonial">
+                            <i class="fas fa-chevron-left"></i>
+                        </button>
+                        <div class="carousel-dots">
+                            <span class="dot active" data-slide="0"></span>
+                            <span class="dot" data-slide="1"></span>
+                            <span class="dot" data-slide="2"></span>
+                        </div>
+                        <button class="carousel-btn next-btn" id="next-testimonial">
+                            <i class="fas fa-chevron-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Contact</span>
+                    <h2 class="section-title">Démarrons Votre Projet</h2>
+                    <p class="section-description">
+                        Prêt à transformer vos idées en réalité digitale ? Contactez-nous pour 
+                        discuter de votre projet et obtenir un devis personnalisé.
+                    </p>
+                </div>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3>Adresse</h3>
+                                <p>123 Rue de l'Innovation<br>75001 Paris, France</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3>Téléphone</h3>
+                                <p>+33 1 23 45 67 89</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3>Email</h3>
+                                <p>contact@creativewave.fr</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3>Horaires</h3>
+                                <p>Lun - Ven: 9h00 - 18h00<br>Sam: 10h00 - 16h00</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-form-container">
+                        <form class="contact-form" id="contact-form">
+                            <div class="form-group">
+                                <label for="name">Nom complet *</label>
+                                <input type="text" id="name" name="name" required>
+                                <span class="error-message" id="name-error"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email *</label>
+                                <input type="email" id="email" name="email" required>
+                                <span class="error-message" id="email-error"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Téléphone</label>
+                                <input type="tel" id="phone" name="phone">
+                            </div>
+                            <div class="form-group">
+                                <label for="company">Entreprise</label>
+                                <input type="text" id="company" name="company">
+                            </div>
+                            <div class="form-group">
+                                <label for="service">Service souhaité</label>
+                                <select id="service" name="service">
+                                    <option value="">Sélectionnez un service</option>
+                                    <option value="web-design">Design UI/UX</option>
+                                    <option value="web-development">Développement Web</option>
+                                    <option value="mobile-app">Application Mobile</option>
+                                    <option value="digital-marketing">Marketing Digital</option>
+                                    <option value="maintenance">Maintenance & Support</option>
+                                    <option value="consulting">Formation & Conseil</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="budget">Budget estimé</label>
+                                <select id="budget" name="budget">
+                                    <option value="">Sélectionnez votre budget</option>
+                                    <option value="5k-10k">5 000€ - 10 000€</option>
+                                    <option value="10k-25k">10 000€ - 25 000€</option>
+                                    <option value="25k-50k">25 000€ - 50 000€</option>
+                                    <option value="50k+">50 000€+</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message *</label>
+                                <textarea id="message" name="message" rows="5" required placeholder="Décrivez votre projet..."></textarea>
+                                <span class="error-message" id="message-error"></span>
+                            </div>
+                            <div class="form-group checkbox-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" id="privacy" name="privacy" required>
+                                    <span class="checkmark"></span>
+                                    J'accepte la <a href="#" target="_blank">politique de confidentialité</a> *
+                                </label>
+                                <span class="error-message" id="privacy-error"></span>
+                            </div>
+                            <button type="submit" class="btn btn-primary submit-btn">
+                                <span class="btn-text">Envoyer le message</span>
+                                <span class="btn-loading">
+                                    <i class="fas fa-spinner fa-spin"></i>
+                                    Envoi en cours...
+                                </span>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <span class="logo-text">Creative<span class="logo-accent">Wave</span></span>
+                    </div>
+                    <p class="footer-description">
+                        Agence créative digitale spécialisée dans la création d'expériences 
+                        web exceptionnelles et innovantes.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Twitter">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Dribbble">
+                            <i class="fab fa-dribbble"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="footer-title">Services</h3>
+                    <ul class="footer-links">
+                        <li><a href="#services">Design UI/UX</a></li>
+                        <li><a href="#services">Développement Web</a></li>
+                        <li><a href="#services">Applications Mobile</a></li>
+                        <li><a href="#services">Marketing Digital</a></li>
+                        <li><a href="#services">Maintenance & Support</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="footer-title">Entreprise</h3>
+                    <ul class="footer-links">
+                        <li><a href="#about">À Propos</a></li>
+                        <li><a href="#team">Notre Équipe</a></li>
+                        <li><a href="#portfolio">Portfolio</a></li>
+                        <li><a href="#testimonials">Témoignages</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="footer-title">Contact</h3>
+                    <div class="footer-contact">
+                        <p><i class="fas fa-map-marker-alt"></i> 123 Rue de l'Innovation, 75001 Paris</p>
+                        <p><i class="fas fa-phone"></i> +33 1 23 45 67 89</p>
+                        <p><i class="fas fa-envelope"></i> contact@creativewave.fr</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <p>&copy; 2024 CreativeWave. Tous droits réservés.</p>
+                    <div class="footer-bottom-links">
+                        <a href="#">Mentions Légales</a>
+                        <a href="#">Politique de Confidentialité</a>
+                        <a href="#">CGV</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="back-to-top" aria-label="Retour en haut">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- Portfolio Modal -->
+    <div id="portfolio-modal" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <div class="modal-body" id="modal-body">
+                <!-- Content will be dynamically loaded -->
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+<script src="./js/script.js"></script>
+</html>
+
